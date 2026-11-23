@@ -1,18 +1,42 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   get_next_line.c                                    :+:      :+:    :+:   */
+/*   abc.c                                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: chbeseme <chbeseme@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/18 15:32:46 by chbeseme          #+#    #+#             */
-/*   Updated: 2026/11/18 16:35:58 by chbeseme         ###   ########.fr       */
+/*   Created: 2026/11/20 11:04:16 by chbeseme          #+#    #+#             */
+/*   Updated: 2026/11/20 14:10:28 by chbeseme         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "get_next_line.h"
+#include <unistd.h>
+#include <stdio.h>
 
-char *get_next_line(int fd)
+void	abc(void)
 {
-	
+	int	i;
+	int	j;
+	int	k;
+
+	i = 'a';
+	k = 1;
+	while (i <= 'z')
+	{
+		j = 1;
+		while (j <= k)
+		{
+			write(1, &i, 1);
+			j++;
+		}
+		k++;
+		i++;
+	}
+	return ;
+}
+
+int	main(void)
+{
+	abc();
+	return (0);
 }

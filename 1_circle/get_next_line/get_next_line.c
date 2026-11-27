@@ -6,7 +6,7 @@
 /*   By: chbeseme <chbeseme@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 15:32:46 by chbeseme          #+#    #+#             */
-/*   Updated: 2026/11/23 09:15:35 by chbeseme         ###   ########.fr       */
+/*   Updated: 2026/11/24 10:15:24 by chbeseme         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -104,7 +104,7 @@ char	*get_next_line(int fd)
 // 	int		fd;
 // 	char	*line;
 
-// 	fd = open("test2.txt", O_RDONLY);
+// 	fd = open("test.txt", O_RDONLY);
 // 	line = get_next_line(fd);
 // 	while (line)
 // 	{
